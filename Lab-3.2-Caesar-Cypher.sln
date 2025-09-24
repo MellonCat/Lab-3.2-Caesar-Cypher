@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab-3.2-Caesar-Cypher", "Lab-3.2-Caesar-Cypher\Lab-3.2-Caesar-Cypher.csproj", "{F4099B4C-C36F-4FCB-828C-6F0AD80ECCE4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CypherLibrary", "CypherLibrary\CypherLibrary.csproj", "{32CC9340-21AF-4BB5-BBF9-3875E44AE28B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F4099B4C-C36F-4FCB-828C-6F0AD80ECCE4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F4099B4C-C36F-4FCB-828C-6F0AD80ECCE4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F4099B4C-C36F-4FCB-828C-6F0AD80ECCE4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F4099B4C-C36F-4FCB-828C-6F0AD80ECCE4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{32CC9340-21AF-4BB5-BBF9-3875E44AE28B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{32CC9340-21AF-4BB5-BBF9-3875E44AE28B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{32CC9340-21AF-4BB5-BBF9-3875E44AE28B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{32CC9340-21AF-4BB5-BBF9-3875E44AE28B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {01E2542F-B243-4594-99D1-F126DBAF3CF2}
+	EndGlobalSection
+EndGlobal
